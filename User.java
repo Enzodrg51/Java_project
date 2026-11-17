@@ -1,4 +1,4 @@
-public abstract class User{
+public class User{
     private String name;
     private int ID;
 
