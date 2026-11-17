@@ -1,0 +1,18 @@
+public class Student extends User{
+    private String programmeCode;
+    private int currentYear;
+
+    public Student(String name, int ID, String programmeCode, int currentYear) {
+        super(name, ID);
+        this.programmeCode = programmeCode;
+        this.currentYear = currentYear;
+    }
+
+    public String getProgrammeCode() {
+        return programmeCode;
+    }
+
+    public int getYear() {
+        return currentYear;
+    }
+}
