@@ -14,4 +14,8 @@ public class User{
     public int getID() {
         return ID;
     }
+
+    public String toString() {
+        return ID + " - " + name;
+    }
 }
