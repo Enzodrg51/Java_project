@@ -1,19 +1,12 @@
 public class Teacher extends User {
+    private String departmentCode;    
 
-    private String module;
-    private String department;    
-
-    public Teacher(String name, int ID,String module , String department){
+    public Teacher(String name, int ID, String departmentCode){
         super(name,ID);
-        this.module = module;
-        this.department = department;
+        this.departmentCode = departmentCode;
     }
 
-    public String getMod(){
-        return module;
-    }
-
-    public String getDep(){
-        return department; 
+    public String getDepartmentCode(){
+        return departmentCode;
     }
 }

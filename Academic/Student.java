@@ -12,7 +12,15 @@ public class Student extends User{
         return programmeCode;
     }
 
+    public void setProgrammeCode(String programmeCode) {
+        this.programmeCode = programmeCode;
+    }
+
     public int getYear() {
         return currentYear;
+    }
+
+    public void setYear(int currentYear) {
+        this.currentYear = currentYear;
     }
 }
