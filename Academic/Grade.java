@@ -9,8 +9,8 @@ public enum Grade {
     C2(2.40, true),
     C3(2.00, true),
     D1(1.60, true),
-    D2(1.20, false),
-    F(0.00, false);
+    F(0.00, false),
+    NG(0.00, false);
 
     private final double points;
     private final boolean pass;
