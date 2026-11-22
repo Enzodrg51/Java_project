@@ -30,6 +30,23 @@ public abstract class CsvRepository<T> {
         }
     }
 
+    public List<T> findAll() {
+        List<T> items = new ArrayList<>();
+        try {
+            List<String> lines = Files.readAllLines(filePath, StandardCharsets.UTF_8);
+            for (int i = 1; i < lines.size(); i++) {
+                String line = lines.get(i).trim();
+                if (!line.isEmpty()) {
+                    items.add(parse(line.split(Separator, -1)));
+                }
+            }
+        }
+        catch (IOException e) {
+            throw new UncheckedIOException("Cannot read file " + filePath, e);
+        }
+        return items;
+    }
+
     public void saveAll(List<T> items) {
         List<String> lines = new ArrayList<>();
         lines.add(header());
@@ -44,6 +61,15 @@ public abstract class CsvRepository<T> {
         }
     }
 
+    public void add(T item) {
+        try {
+            Files.write(filePath, List.of(format(item)), StandardCharsets.UTF_8, StandardOpenOption.APPEND);
+        }
+        catch (IOException e) {
+            throw new UncheckedIOException("Cannot write file " + filePath, e);
+        }
+    }
+    
     protected abstract String header();
 
     protected abstract T parse(String[] fields);
