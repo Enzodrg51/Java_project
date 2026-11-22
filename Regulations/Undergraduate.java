@@ -2,15 +2,17 @@ package Regulations;
 
 public class Undergraduate implements ProgressionRule{
 
-    private static final double min_QCA = 2.00;
+    private static final double MIN_QCA = 2.00;
 
-    public ProgressionStatus evaluate(double QCA,int failedModules){
-        if (QCA < min_QCA){
+    @Override
+    public ProgressionStatus evaluate(double qca,int failedModules){
+        if (qca < MIN_QCA){
             return ProgressionStatus.DOES_NOT_PROGRESS;
             }
         return ProgressionStatus.PROGRESS;
         }
 
+    @Override
     public String getLevelCode(){
         return "UG";
     } 

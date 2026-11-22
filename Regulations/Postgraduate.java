@@ -1,0 +1,19 @@
+package Regulations;
+
+public class Postgraduate implements ProgressionRule{
+    
+    private static final double MIN_QCA = 2.00;
+
+    @Override
+    public ProgressionStatus evaluate(double qca, int failedModules){
+        if (qca < MIN_QCA){
+            return ProgressionStatus.DOES_NOT_PROGRESS;
+        }
+        return ProgressionStatus.PROGRESS;
+    }
+
+    @Override 
+    public String getLevelCode(){
+        return "PG";
+    }
+}
