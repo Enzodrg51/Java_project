@@ -56,8 +56,8 @@ public class Programme {
         return rule;
     }
 
-    public ProgressionStatus evaluate(double qca, int failedModule) {
-        return rule.evaluate(qca, failedModule);
+    public ProgressionStatus evaluate(double qca, List<Grade> grades) {
+        return rule.evaluate(qca, grades);
     }
 
     @Override
