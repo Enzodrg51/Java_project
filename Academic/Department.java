@@ -1,3 +1,5 @@
+package Academic;
+
 public class Department {
     private String code;
     private String name;

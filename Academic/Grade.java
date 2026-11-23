@@ -1,3 +1,5 @@
+package Academic;
+
 public enum Grade {
 
     A1(4.00, true),

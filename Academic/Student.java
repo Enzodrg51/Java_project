@@ -1,3 +1,5 @@
+package Academic;
+
 public class Student extends User{
     private String programmeCode;
     private int currentYear;
@@ -22,5 +24,12 @@ public class Student extends User{
 
     public void setYear(int currentYear) {
         this.currentYear = currentYear;
+    }
+
+    public boolean isRegistered() {
+        if (programmeCode != null) {
+            return true;
+        }
+        return false;
     }
 }

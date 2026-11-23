@@ -1,3 +1,5 @@
+package Academic;
+
 public class Module {
 
     private String code;

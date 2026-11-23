@@ -1,3 +1,5 @@
+package Academic;
+
 public class Result {
 
     private String studentId;

@@ -1,19 +1,26 @@
+package Academic;
+
 import java.util.ArrayList;
+import java.util.List;
+import java.util.Collections;
+import Regulations.ProgressionRule;
+import Regulations.ProgressionStatus;
 
 public class Programme {
-    private String code;
-    private String name;
-    private int durationYears;
-    private String departmentCode;
-    private ArrayList<String> moduleCodes = new ArrayList<String>();
-    //private type type;
+    private final String code;
+    private final String name;
+    private final int durationYears;
+    private final String departmentCode;
+    private final ArrayList<String> moduleCodes;
+    private final ProgressionRule rule;
 
-    public Programme(String code, String name, int durationYears, String departmentCode) {
+    public Programme(String code, String name, int durationYears, String departmentCode, ProgressionRule rule) {
         this.code = code;
         this.name = name;
         this.durationYears = durationYears;
         this.departmentCode = departmentCode;
-        //this.type = type;
+        this.rule = rule;
+        this.moduleCodes = new ArrayList<>();
     }
 
     public String getCode() {
@@ -32,7 +39,7 @@ public class Programme {
         return departmentCode;
     }
 
-    public void addModuleCode(String moduleCode) {
+    public void addModule(String moduleCode) {
         if (moduleCodes.contains(moduleCode)) {
             System.out.println("Already in the module list.");
             return;
@@ -41,9 +48,20 @@ public class Programme {
         System.out.println("Done.");
     }
 
-    public ArrayList<String> getModuleCodes() {
-        return moduleCodes;
+    public List<String> getModuleCodes() {
+        return Collections.unmodifiableList(moduleCodes);
     }
 
-    //gettype and other maybe
+    public ProgressionRule getRule() {
+        return rule;
+    }
+
+    public ProgressionStatus evaluate(double qca, int failedModule) {
+        return rule.evaluate(qca, failedModule);
+    }
+
+    @Override
+    public String toString() {
+        return code + " - " + name + " (" + durationYears + " years)";
+    }
 }
