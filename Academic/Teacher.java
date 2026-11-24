@@ -1,3 +1,5 @@
+package Academic;
+
 public class Teacher extends User {
     private String departmentCode;    
 

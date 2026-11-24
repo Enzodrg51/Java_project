@@ -3,6 +3,9 @@
  * @author Enzo DORIGO/Antoine DOUINE
  */
 
+package Academic;
+
+
 public class Result {
 
     private String studentId;

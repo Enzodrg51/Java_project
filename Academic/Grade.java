@@ -2,6 +2,7 @@
  * Represents the grading scale of the University of Limerick.
  * @author Enzo DORIGO/Antoine DOUINE
  */
+package Academic;
 
 public enum Grade {
 
