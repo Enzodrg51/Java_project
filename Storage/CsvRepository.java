@@ -20,7 +20,7 @@ public abstract class CsvRepository<T> {
         try {
             if (Files.notExists(this.filePath)) {
                 if (this.filePath.getParent() != null) {
-                    Files.createDirectories(this.filePath);
+                    Files.createDirectories(this.filePath.getParent());
                 }
                 Files.write(this.filePath, List.of(header()), StandardCharsets.UTF_8);
             }
