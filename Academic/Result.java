@@ -8,7 +8,7 @@ package Academic;
 
 public class Result {
 
-    private String studentId;
+    private int ID;
     private String moduleCode;
     private String academicYear;
     private int semester;
@@ -16,14 +16,14 @@ public class Result {
 
     /** 
      * Constructor of the result class with the student ID, module code, year, semester and the grade.
-     * @param studentId The student ID.
+     * @param ID The student ID.
      * @param moduleCode The module code.
      * @param academicYear The academic year in wich the student is.
      * @param semester The semester in wich the student is.
      * @param grade The grade given for the module.
      */
-    public Result(String studentId, String moduleCode, String academicYear, int semester, Grade grade){
-        this.studentId = studentId;
+    public Result(int ID, String moduleCode, String academicYear, int semester, Grade grade){
+        this.ID = ID;
         this.moduleCode = moduleCode;
         this.academicYear = academicYear;
         this.semester = semester;
@@ -32,10 +32,10 @@ public class Result {
     
     /**
     * Returns the student ID.
-    * @return studentId 
+    * @return ID 
     */
-    public String getStudentId(){
-        return studentId;
+    public int getStudentId(){
+        return ID;
     }
 
     /**
