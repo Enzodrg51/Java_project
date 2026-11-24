@@ -41,11 +41,9 @@ public class Programme {
 
     public void addModule(String moduleCode) {
         if (moduleCodes.contains(moduleCode)) {
-            System.out.println("Already in the module list.");
             return;
         }   
         moduleCodes.add(moduleCode);
-        System.out.println("Done.");
     }
 
     public List<String> getModuleCodes() {
