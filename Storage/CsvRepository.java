@@ -57,7 +57,7 @@ public abstract class CsvRepository<T> {
             Files.write(filePath, lines, StandardCharsets.UTF_8);
         }
         catch (IOException e) {
-            throw new UncheckedIOException("CCannot write file " + filePath, e);
+            throw new UncheckedIOException("Cannot write file " + filePath, e);
         }
     }
 
