@@ -1,7 +1,6 @@
 package Storage;
 
 import Academic.Department;
-import Academic.Student;
 
 /**
  * Stores the departments of the university in a CSV file
