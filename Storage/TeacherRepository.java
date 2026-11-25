@@ -4,7 +4,6 @@
  */
 package Storage;
 
-import Academic.Student;
 import Academic.Teacher;
 
 public class TeacherRepository extends CsvRepository<Teacher> {
