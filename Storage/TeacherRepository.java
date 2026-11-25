@@ -4,6 +4,7 @@
  */
 package Storage;
 
+import Academic.Student;
 import Academic.Teacher;
 
 public class TeacherRepository extends CsvRepository<Teacher> {
@@ -55,15 +56,24 @@ public class TeacherRepository extends CsvRepository<Teacher> {
 
     /**
      * Looks up a teacher by id.
-     * @param id the id to search for, as text 
+     * @param id the id to search for
      * @return the matching Teacher, or null if no teacher has this id
      */
-    public Teacher findById(String id){
-        for (Teacher teacher : findAll()){
-            String teachers = String.valueOf(teacher.getID());
-            if(teachers.equals(id))
-                return teacher;
+    public Teacher findById(int id){
+        for (Teacher t : findAll()) {
+            if (t.getID() == id) {
+                return t;
+            }
         }
         return null;
+    }
+
+    /**
+     * Checks if a teacher with this ID already exist
+     * @param id the teacher ID
+     * @return true if there is a teacher with this ID
+     */
+    public boolean exists(int id) {
+        return findById(id) != null;
     }
 }

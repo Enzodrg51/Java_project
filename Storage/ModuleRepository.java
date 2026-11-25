@@ -70,6 +70,15 @@ public class ModuleRepository extends CsvRepository<Module>{
     }
 
     /**
+     * Checks if a module with this code already exist
+     * @param code the module code
+     * @return true if there is a module with this code
+     */
+    public boolean exists(String code) {
+        return findByCode(code) != null;
+    }
+
+    /**
      * Looks up a module by teacher's ID.
      * @param techaerID 
      * @return found

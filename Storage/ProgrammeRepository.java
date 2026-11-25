@@ -36,6 +36,15 @@ public class ProgrammeRepository extends CsvRepository<Programme> {
     }
 
     /**
+     * Checks if a programme with this code already exist
+     * @param code the programme code
+     * @return true if there is a programme with this code
+     */
+    public boolean exists(String code) {
+        return findByCode(code) != null;
+    }
+
+    /**
      * Looks up a programme by departement code.
      * @param deptCode 
      * @return found
