@@ -95,8 +95,7 @@ public class ProgrammeRepository extends CsvRepository<Programme> {
     @Override
     protected Programme parse(String[] fields) {
         Programme programme = new Programme(fields[0].trim(),fields[1].trim(),
-        Integer.parseInt(fields[2].trim()),
-                fields[3].trim(),createRule(fields[4].trim()));
+        Integer.parseInt(fields[2].trim()),fields[3].trim(),createRule(fields[4].trim()));
         if (fields.length > 5 && !fields[5].trim().isEmpty()) {
             for (String moduleCode : fields[5].split(MODULE_SEP)) {
                 if (!moduleCode.trim().isEmpty()) {

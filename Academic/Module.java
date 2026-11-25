@@ -13,7 +13,7 @@ public class Module {
     private String name;
     private int credits;
     private int semester; 
-    private String teacherId;
+    private int teacherId;
 
     /**
      * Constructor of the class with the given code, name, credits,  semester and the faculty ID.
@@ -23,7 +23,7 @@ public class Module {
      * @param semester The semester in which the module is studied.
      * @param teacherId The teacher's ID 
      */
-    public Module( String code,String name,int credits,int semester,String teacherId){
+    public Module( String code,String name,int credits,int semester,int teacherId){
         this.code = code;
         this.name = name;
         this.credits = credits;
@@ -52,7 +52,7 @@ public class Module {
      * @return teacherId
      */
 
-    public String getTeacherId(){
+    public int getTeacherId(){
         return teacherId;
     }
 
