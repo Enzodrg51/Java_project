@@ -18,6 +18,9 @@ public class Student extends User{
      */
     public Student(String name, int ID, String programmeCode, int currentYear) {
         super(name, ID);
+        if (programmeCode == null) {
+            programmeCode = "";
+        }
         this.programmeCode = programmeCode;
         this.currentYear = currentYear;
     }
@@ -34,6 +37,9 @@ public class Student extends User{
      * @param programmeCode the code of the programme
      */
     public void setProgrammeCode(String programmeCode) {
+        if (programmeCode == null) {
+            programmeCode = "";
+        }
         this.programmeCode = programmeCode;
     }
 
@@ -57,7 +63,7 @@ public class Student extends User{
      * @return true if the programme code is set
      */
     public boolean isRegistered() {
-        if (programmeCode != null) {
+        if (!programmeCode.isBlank()) {
             return true;
         }
         return false;
