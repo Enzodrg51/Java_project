@@ -70,6 +70,7 @@ public class ProgrammeRepository extends CsvRepository<Programme> {
             if (all.get(i).getCode().equals(programme.getCode())) {
                 all.set(i, programme);
                 saveAll(all);
+                return;
             }
         }
         throw new IllegalArgumentException("Unknown programme: " + programme.getCode());

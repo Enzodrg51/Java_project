@@ -22,7 +22,7 @@ public class DepartmentRepository extends CsvRepository<Department>{
      */
     public Department findByCode(String code) {
         for (Department d : findAll()) {
-            if (d.getCode() == code) {
+            if (d.getCode().equalsIgnoreCase(code)) {
                 return d;
             }
         }
