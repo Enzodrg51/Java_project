@@ -75,7 +75,7 @@ public class QcaCalculator {
         return compute(selected, modules);
     }
 
-
+    
     /**
      * Qca over the whole programme
      * @param results
