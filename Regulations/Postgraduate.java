@@ -6,7 +6,7 @@ public class Postgraduate implements ProgressionRule{
 
     @Override
     public ProgressionStatus evaluate(double qca, int failedModules){
-        if (qca < MIN_QCA && failedModules == 0){
+        if (qca >= MIN_QCA && failedModules == 0){
             return ProgressionStatus.DOES_NOT_PROGRESS;
         }
         return ProgressionStatus.PROGRESS;
