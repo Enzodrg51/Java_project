@@ -15,8 +15,8 @@ import java.util.List;
 
 public class TeacherMenu {
 
-    private RecordsService service;
-    private InputMenu input;
+    private final RecordsService service;
+    private final InputMenu input;
 
     /**
      * Constructor class.
@@ -37,6 +37,7 @@ public class TeacherMenu {
         List<Module> modules = service.getModuleTaughtBy(teacherID);
         if (modules.isEmpty()){
             System.out.println("You teach no module.");
+            return;
         }
         System.out.println("Your module: ");
         for (int i = 0; i < modules.size(); i++){
@@ -48,17 +49,18 @@ public class TeacherMenu {
 
         List<Student> students = service.getStudentInModule(chosen.getCode());
         if (students.isEmpty()){
-            System.out.println("No student's is registred on this module.");   
+            System.out.println("No student's is registred on this module.");
+            return;   
         }
 
-        String year = input.readLine("Academic Year (2026/27): ");
+        String year = input.readAcademicYear("Academic Year (2026/27): ");
         for (Student s : students){
             Grade grade = input.readGrade("Grade for " + s + ": ");
             try {
                 String modcode = String.valueOf(chosen.getCode());
-                service.recordResult(s.getID(), s.getID(), modcode,year, grade);
+                service.recordResult(teacherID, s.getID(), modcode,year, grade);
             } catch (IllegalArgumentException e){
-                System.out.println("Error: " + e);
+                System.out.println("Error: " + e.getMessage());
             } 
         }
         System.out.println("Results submitted successfully");
@@ -72,7 +74,7 @@ public class TeacherMenu {
         try{
             System.out.println(service.getTranscript(ID));
         } catch (IllegalArgumentException e){
-            System.out.println("Error: " + e);
+            System.out.println("Error: " + e.getMessage());
         }
     }
 
