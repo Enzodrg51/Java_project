@@ -47,7 +47,7 @@ public class TeacherMenu {
 
         List<Student> students = service.getStudentInModule(chosen.getCode());
         if (students.isEmpty()){
-            System.out.println("No student is registred on this module.");
+            System.out.println("No student is registered on this module.");
             return;   
         }
 

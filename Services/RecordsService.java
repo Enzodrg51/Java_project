@@ -223,7 +223,7 @@ public class RecordsService {
             rule = new Postgraduate();
         }
         else {
-            throw new IllegalArgumentException("The level mus be UG or PG");
+            throw new IllegalArgumentException("The level must be UG or PG");
         }
         programmes.add(new Programme(code, name, durationYears, departmentCode, rule));
     }
@@ -366,7 +366,7 @@ public class RecordsService {
     public String holdExamBoard(String departmentCode, String academicYear, int semester) {
         Department d = departments.findByCode(departmentCode);
         if (d == null) {
-            throw new IllegalArgumentException("No demaprtment with this code");
+            throw new IllegalArgumentException("No department with this code");
         }
         Map<String, Module> moduleMap = modules.asMap();
         StringBuilder report = new StringBuilder();
