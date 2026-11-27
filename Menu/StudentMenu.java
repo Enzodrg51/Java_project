@@ -26,7 +26,7 @@ public class StudentMenu {
      * Asks for the student's ID to show the menu
      */
     public void show() {
-        int ID = input.readInt("Your student ID: ", 0, 99999999);
+        int ID = input.readInt("Your student ID: ", 10000000, 99999999);
         Student s;
         try {
             s = service.getStudent(ID);
