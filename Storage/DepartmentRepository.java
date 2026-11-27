@@ -72,9 +72,9 @@ public class DepartmentRepository extends CsvRepository<Department>{
     }
 
     /**
-     * Finds a department by their code
-     * @param code the code of the department
-     * @return the department with this code or null
+     * Finds a department by their ID
+     * @param ID the ID of the department
+     * @return the department with this ID
      */
     public Department findByID(int ID) {
         for (Department d : findAll()) {
