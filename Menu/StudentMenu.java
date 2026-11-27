@@ -1,4 +1,4 @@
-package Menus;
+package Menu;
 
 import Academic.Student;
 import Services.RecordsService;
