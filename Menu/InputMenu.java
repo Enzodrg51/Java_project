@@ -55,6 +55,21 @@ public class InputMenu{
     }
 
     /**
+     * Reads a valid academic year (format: 2026/27)
+     * @param text the academic year
+     * @return the academic year typed by the user
+     */
+    public String readAcademicYear(String text) {
+        while (true) {
+            String line = readLine(text);
+            if (line.matches("\\d{4}/\\d{2}")) {
+                return line;
+            }
+            System.out.println("Please use the format 2026/27");
+        }
+    }
+
+    /**
      * Reads a valid grade(A1,A2,....,F,NG)
      * @param grade
      * @return the matching grade
