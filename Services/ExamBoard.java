@@ -9,6 +9,7 @@ import java.util.Map;
 
 /**
  * Exam board of a department
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class ExamBoard {
     /** Calculates the cumulative QCA of the student */

@@ -5,6 +5,7 @@ import Academic.Department;
 
 /**
  * Menu of department
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class DepartmentMenu {
     /** Service used to read and record the data */
@@ -44,7 +45,7 @@ public class DepartmentMenu {
             System.out.println("1 : Add a student");
             System.out.println("2 : Add a programme");
             System.out.println("3 : Add a module");
-            System.out.println("4 : Register a student on programme");
+            System.out.println("4 : Register a student on a programme");
             System.out.println("5 : Hold an exam board");
             System.out.println("0 : Back");
             int choice = input.readInt("Choice: ", 0, 5);

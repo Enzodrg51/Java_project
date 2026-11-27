@@ -1,11 +1,9 @@
+package Academic;
+
 /**
  * Represent the academic result obtained by a student in a given module for specific years and semester.
  * @author Enzo DORIGO/Antoine DOUINE
  */
-
-package Academic;
-
-
 public class Result {
 
     private int ID;

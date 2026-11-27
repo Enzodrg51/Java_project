@@ -1,12 +1,11 @@
-/**
- * Reads and validates what the user types in the console.
- * @author Enzo DORIGO/Antoine DOUINE
- */
-
 package Menu;
 import Academic.Grade;
 import java.util.Scanner;
 
+/**
+ * Reads and validates what the user types in the console.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class InputMenu{
     
     private Scanner scanner;
@@ -28,7 +27,7 @@ public class InputMenu{
                 return line;
             }
             System.out.println("Input cannot be empty.");
-            System.out.println("Please enter a text");
+            System.out.println("Please enter some text");
         }
     }
 
@@ -80,7 +79,7 @@ public class InputMenu{
             try{
                 return Grade.fromString(text);
             } catch (IllegalArgumentException e){
-                System.out.println("Unknow grade.");
+                System.out.println("Unknown grade.");
             }
         }
     }

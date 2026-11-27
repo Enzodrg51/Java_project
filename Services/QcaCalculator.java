@@ -1,16 +1,16 @@
 package Services;
 
-/**
- * Class to calcul the QCA
- * @author Enzo Dorigo/Antoine Douine
- */
-
 import Academic.Module;
 import Academic.Result;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+
+/**
+ * Class to calcul the QCA
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class QcaCalculator {
 
     /**

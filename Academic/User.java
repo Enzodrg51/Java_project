@@ -3,6 +3,7 @@ package Academic;
 /**
  * Parent class for every person using the system.
  * It stores the informations common to all users.
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class User{
     /** The name of the user */

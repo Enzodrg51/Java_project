@@ -5,6 +5,7 @@ import Services.RecordsService;
 
 /**
  * Menu of a student
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class StudentMenu {
     /** Service used to read the student's data */

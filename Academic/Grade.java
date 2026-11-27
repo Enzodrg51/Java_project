@@ -1,9 +1,9 @@
+package Academic;
+
 /**
  * Represents the grading scale of the University of Limerick.
  * @author Enzo DORIGO/Antoine DOUINE
  */
-package Academic;
-
 public enum Grade {
 
     /**
@@ -64,7 +64,7 @@ public enum Grade {
         try {
             return Grade.valueOf(text.trim().toUpperCase());
         } catch (IllegalArgumentException e){
-            throw new IllegalArgumentException("Unknow grade :" + text);
+            throw new IllegalArgumentException("Unknown grade :" + text);
 
         }
     }

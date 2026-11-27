@@ -1,9 +1,3 @@
-/**
- * Console menu for teacher.
- * @author Enzo DORIGO/Antoine DOUINE
- */
-
-
 package Menu;
 
 import Academic.Grade;
@@ -13,6 +7,10 @@ import Academic.Student;
 import Services.RecordsService;
 import java.util.List;
 
+/**
+ * Console menu for teacher.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class TeacherMenu {
 
     private final RecordsService service;
@@ -39,7 +37,7 @@ public class TeacherMenu {
             System.out.println("You teach no module.");
             return;
         }
-        System.out.println("Your module: ");
+        System.out.println("Your modules: ");
         for (int i = 0; i < modules.size(); i++){
             Module m = modules.get(i);
             System.out.println((i+1) + " : " + m.getCode() + " - " + m.getName());
@@ -49,11 +47,11 @@ public class TeacherMenu {
 
         List<Student> students = service.getStudentInModule(chosen.getCode());
         if (students.isEmpty()){
-            System.out.println("No student's is registred on this module.");
+            System.out.println("No student is registred on this module.");
             return;   
         }
 
-        String year = input.readAcademicYear("Academic Year (2026/27): ");
+        String year = input.readAcademicYear("Academic Year (e.g. 2026/27): ");
         for (Student s : students){
             Grade grade = input.readGrade("Grade for " + s + ": ");
             try {
@@ -113,6 +111,4 @@ public class TeacherMenu {
             }
         }
     }
-
-
 }

@@ -9,6 +9,7 @@ import Regulations.ProgressionStatus;
 /**
  * A programme of study run by a department.
  * It contains a list of modules and uses a ProgressionRule to decide if a student progress or not.
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class Programme {
     /** The unique code of the programme */

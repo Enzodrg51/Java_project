@@ -5,6 +5,7 @@ import Academic.Department;
 /**
  * Stores the departments of the university in a CSV file
  * format: code,name
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class DepartmentRepository extends CsvRepository<Department>{
     /**

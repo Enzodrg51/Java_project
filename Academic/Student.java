@@ -2,6 +2,7 @@ package Academic;
 
 /**
  * A student of the university.
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class Student extends User{
     /** Code of the programm the student is registered on */

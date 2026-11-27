@@ -1,9 +1,3 @@
-/**
- * Builds the text of a student's transcript: results grouped by academic year
- * and semester, with the QCA of each semester, of each year and the overall QCA.
- * @author Enzo DORIGO/Antoine DOUINE
- */
-
 package Services;
 
 import Academic.Module;
@@ -16,6 +10,11 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeSet;
 
+/**
+ * Builds the text of a student's transcript: results grouped by academic year
+ * and semester, with the QCA of each semester, of each year and the overall QCA.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class TranscriptGenerator {
     
     private QcaCalculator qcaCal;
@@ -36,8 +35,8 @@ public class TranscriptGenerator {
        
         StringBuilder sb = new StringBuilder();
         sb.append("Transcript:\n");
-        sb.append("Student:").append(student).append("\n");
-        sb.append("Programme:").append(programme.getName()).append(" ").append(programme.getCode()).append("\n");
+        sb.append("Student: ").append(student).append("\n");
+        sb.append("Programme: ").append(programme.getName()).append(" ").append(programme.getCode()).append("\n");
 
         Set<String> years = new TreeSet<>();
         for (Result r : results){
@@ -50,7 +49,7 @@ public class TranscriptGenerator {
         }
 
         for (String year : years){
-            sb.append("Academic year").append(year).append("\n");
+            sb.append("Academic year ").append(year).append("\n");
 
             for ( int semester = 1; semester <= 2;semester ++){
                 List<Result> semResults = new ArrayList<>();

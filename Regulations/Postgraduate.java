@@ -1,5 +1,9 @@
 package Regulations;
 
+/**
+ * Postgraduate class evaluates if a postgraduate student progress or not.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class Postgraduate implements ProgressionRule{
     
     private static final double MIN_QCA = 2.00;

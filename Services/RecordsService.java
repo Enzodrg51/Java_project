@@ -9,7 +9,8 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Single entry point of the student records system. The menus only call this class
+ * Single entry point of the student records system. The menus only call this class.
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class RecordsService {
     /** Students stored in students.csv */
@@ -193,7 +194,7 @@ public class RecordsService {
      */
     public void addStudent(int ID, String name) {
         if (students.exists(ID)) {
-            throw new IllegalArgumentException("A student with this ID already exist");
+            throw new IllegalArgumentException("A student with this ID already exists");
         }
         students.add(new Student(name, ID, "", 1));
     }
@@ -209,7 +210,7 @@ public class RecordsService {
      */
     public void addProgramme(String code, String name, int durationYears, String departmentCode, String level) {
         if (programmes.exists(code)) {
-            throw new IllegalArgumentException("A programme with this code already exist");
+            throw new IllegalArgumentException("A programme with this code already exists");
         }
         if (!departments.exists(departmentCode)) {
             throw new IllegalArgumentException("No department with this code");
@@ -238,7 +239,7 @@ public class RecordsService {
      */
     public void addModule(String code, String name, int credits, int semester, int teacherID, String programmeCode) {
         if (modules.exists(code)) {
-            throw new IllegalArgumentException("A module with this code already exist");
+            throw new IllegalArgumentException("A module with this code already exists");
         }
         if (semester != 1 && semester != 2) {
             throw new IllegalArgumentException("The semester must be 1 or 2");
@@ -289,11 +290,11 @@ public class RecordsService {
             throw new IllegalArgumentException("No module with this code");
         }
         if (m.getTeacherId() != teacherID) {
-            throw new IllegalArgumentException("This teacher is not responsible of this module");
+            throw new IllegalArgumentException("This teacher is not responsible for this module");
         }
         Programme p = getProgrammeOf(s);
         if (!p.getModuleCodes().contains(m.getCode())) {
-            throw new IllegalArgumentException("This module is not a part of the programme of this student");
+            throw new IllegalArgumentException("This module is not part of the programme of this student");
         }
         results.saveOrReplace(new Result(studentID, m.getCode(), academicYear, m.getSemester(), grade));
     }

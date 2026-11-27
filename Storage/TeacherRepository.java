@@ -1,11 +1,11 @@
-/**
- * This class only provides what is specific to teachers: the CSV header, the line-to-object conversion and the lookup by id.
- * @author Enzo DORIGO/Antoine DOUINE
- */
 package Storage;
 
 import Academic.Teacher;
 
+/**
+ * This class only provides what is specific to teachers: the CSV header, the line-to-object conversion and the lookup by id.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class TeacherRepository extends CsvRepository<Teacher> {
 
     /**

@@ -3,7 +3,8 @@ package Menu;
 import Services.RecordsService;
 
 /**
- * EEntry point of the UL Student Record System.
+ * Entry point of the UL Student Record System.
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class Main {
 

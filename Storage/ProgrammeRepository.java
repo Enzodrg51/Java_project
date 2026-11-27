@@ -1,7 +1,3 @@
-/**
- * Only the CSV header, the line/object conversion and the lookups live here.
- * @author Enzo DORIGO/Antoine DOUINE
- */
 package Storage;
 
 import Academic.Programme;
@@ -9,7 +5,10 @@ import Regulations.*;
 import java.util.ArrayList;
 import java.util.List;
 
-
+/**
+ * Only the CSV header, the line/object conversion and the lookups live here.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class ProgrammeRepository extends CsvRepository<Programme> {
 
     private static final String MODULE_SEP = ";";

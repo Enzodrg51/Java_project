@@ -8,6 +8,7 @@ import java.util.List;
 /**
  * SStores the module results of the students in a CSV file
  * format: studentID,moduleCode,academicYear,semester,grade
+ * @author Enzo DORIGO/Antoine DOUINE
  */
 public class ResultRepository extends CsvRepository<Result> {
     

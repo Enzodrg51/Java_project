@@ -1,12 +1,9 @@
+package Academic;
 
 /**
  * Represent an academic module at University of Limerick.
  * @author Enzo DORIGO/Antoine DOUINE
  */
-
-package Academic;
-
-
 public class Module {
 
     private String code;
