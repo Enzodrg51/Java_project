@@ -54,7 +54,7 @@ public class DepartmentMenu {
                     addStudent();
                 }
                 else if (choice == 2) {
-                    addProgramme(code);
+                    addProgramme(d.getCode());
                 }
                 else if (choice == 3) {
                     addModule();
@@ -63,7 +63,7 @@ public class DepartmentMenu {
                     registerStudent();
                 }
                 else if (choice == 5) {
-                    holdExamBoard(code);
+                    holdExamBoard(d.getCode());
                 }
                 else {
                     running = false;
