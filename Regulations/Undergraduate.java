@@ -1,7 +1,7 @@
 package Regulations;
 
 /**
- * Undergraduate class evaluates if a undergraduate student progress or not.
+ * Undergraduate class evaluates if an undergraduate student progress or not.
  * @author Enzo DORIGO/Antoine DOUINE 
  */
 public class Undergraduate implements ProgressionRule{
