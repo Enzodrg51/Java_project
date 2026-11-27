@@ -78,6 +78,20 @@ public class RecordsService {
     }
 
     /**
+     * Finds a department
+     * @param code the department code
+     * @return the department
+     * @throws IllegalArgumentException if the deârtment does not exist
+     */
+    public Department getDepartment(String code) {
+        Department d = departments.findByCode(code);
+        if (d == null) {
+            throw new IllegalArgumentException("No department with this code");
+        }
+        return d;
+    }
+
+    /**
      * Returns the modules a teacher is responsible for
      * @param teacherID the teacher ID
      * @return the modules of this teacher
