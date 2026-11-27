@@ -55,8 +55,8 @@ public class TeacherMenu {
         for (Student s : students){
             Grade grade = input.readGrade("Grade for " + s + ": ");
             try {
-                String semester = String.valueOf(chosen.getSemester());
-                service.recordResult(s.getID(), s.getID(), year,semester, grade);
+                String modcode = String.valueOf(chosen.getCode());
+                service.recordResult(s.getID(), s.getID(), modcode,year, grade);
             } catch (IllegalArgumentException e){
                 System.out.println("Error: " + e);
             } 
