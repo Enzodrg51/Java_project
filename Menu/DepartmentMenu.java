@@ -54,7 +54,7 @@ public class DepartmentMenu {
                     addStudent();
                 }
                 else if (choice == 2) {
-                    addProgramme();
+                    addProgramme(code);
                 }
                 else if (choice == 3) {
                     addModule();
@@ -63,7 +63,7 @@ public class DepartmentMenu {
                     registerStudent();
                 }
                 else if (choice == 5) {
-                    holdExamBoard();
+                    holdExamBoard(code);
                 }
                 else {
                     running = false;
@@ -109,6 +109,24 @@ public class DepartmentMenu {
         String programmeCode = input.readLine("Programme code: ");
         service.addModule(code, name, credits, semester, teacherID, programmeCode);
         System.out.println("Module added");
-        
+    }
+
+    /**
+     * Asks for a student ID and a programme code and register the student on that programme
+     */
+    private void registerStudent() {
+        int studentID = input.readInt("Student ID: ", 10000000, 99999999);
+        String programmeCode = input.readLine("Programme code: ");
+        service.registerStudent(studentID, programmeCode);
+        System.out.println("Student registered");
+    }
+
+    /**
+     * Asks for the academic year and semester, then displays the exam board report of the department
+     */
+    private void holdExamBoard(String departmentCode) {
+        String year = input.readAcademicYear("Academic year (e.g. 2026/27): ");
+        int semester = input.readInt("Semester (1 or 2): ", 1, 2);
+        System.out.println(service.holdExamBoard(departmentCode, year, semester));
     }
 }
