@@ -38,7 +38,7 @@ public class DepartmentMenu {
         System.out.println("Department: " + d.getName());
 
         boolean running = true;
-        while (running = true) {
+        while (running == true) {
             System.out.println();
             System.out.println("=== Department Menu ===");
             System.out.println("1 : Add a student");
