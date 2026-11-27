@@ -8,7 +8,7 @@ public interface ProgressionRule {
     /**
      * Decides if a student progresses
      * @param qca the cumulative QCA of the student
-     * @param failedModule the number of failed modules
+     * @param failedModules the number of failed modules
      * @return PROGRESS if the student meets the minimum standards, DOES_NOT_PROGRESS otherwise
      */
     public ProgressionStatus evaluate(double qca, int failedModules);

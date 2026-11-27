@@ -88,6 +88,7 @@ public class DepartmentMenu {
 
     /**
      * Asks for the data of a new programme and adds the programme
+     * @param departmentCode
      */
     private void addProgramme(String departmentCode) {
         String code = input.readLine("Programme code: ");
@@ -124,6 +125,7 @@ public class DepartmentMenu {
 
     /**
      * Asks for the academic year and semester, then displays the exam board report of the department
+     * @param departmentCode
      */
     private void holdExamBoard(String departmentCode) {
         String year = input.readAcademicYear("Academic year (e.g. 2026/27): ");

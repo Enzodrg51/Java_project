@@ -233,6 +233,7 @@ public class RecordsService {
      * @param code the module code
      * @param name the module name
      * @param credits the number of credits of the module
+     * @param semester the semester in wich the module is.
      * @param teacherID the ID of the teacher responsible of the module
      * @param programmeCode the code of the programme the module belongs to
      * @throws IllegalArgumentException if the code is already used, the semester is not 1 or 2, the teacher or the programme does not exist

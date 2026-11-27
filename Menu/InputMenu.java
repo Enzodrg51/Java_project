@@ -16,7 +16,7 @@ public class InputMenu{
 
     /**
      * Reads non-empty line of text
-     * @param prompt
+     * @param inp
      * @return line
      */
     public String readLine(String inp){

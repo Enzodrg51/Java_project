@@ -11,7 +11,7 @@ public class Postgraduate implements ProgressionRule{
     /**
      * Decides if a postgraduate student progresses
      * @param qca the cumulative QCA of the student
-     * @param failedModule the number of failed modules
+     * @param failedModules the number of failed modules
      * @return PROGRESS if all conditions ar met, DOES_NOT_PROGRESS otherwise
      */
     @Override

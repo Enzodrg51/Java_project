@@ -24,7 +24,7 @@ public abstract class CsvRepository<T> {
     /**
      * Creates a repository for a CSV file. If the file does not exist, it is created with its header line
      * @param filePath the path of the file
-     * @throws UncheckeIOException if the file or its folder cannot be created
+     * @throws UncheckedIOException if the file or its folder cannot be created
      */
     public CsvRepository(String filePath) {
         this.filePath = Paths.get(filePath);

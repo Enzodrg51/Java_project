@@ -80,7 +80,7 @@ public class ModuleRepository extends CsvRepository<Module>{
 
     /**
      * Looks up a module by teacher's ID.
-     * @param techaerID 
+     * @param teacherId 
      * @return found
      */
     public List<Module> findByTeacherId(int teacherId) {
