@@ -80,12 +80,12 @@ public class RecordsService {
 
     /**
      * Finds a department
-     * @param code the department code
+     * @param ID the department ID
      * @return the department
-     * @throws IllegalArgumentException if the deârtment does not exist
+     * @throws IllegalArgumentException if the department does not exist
      */
-    public Department getDepartment(String code) {
-        Department d = departments.findByCode(code);
+    public Department getDepartment(int ID) {
+        Department d = departments.findByID(ID);
         if (d == null) {
             throw new IllegalArgumentException("No department with this code");
         }

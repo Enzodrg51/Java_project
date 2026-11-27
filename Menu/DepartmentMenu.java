@@ -27,10 +27,10 @@ public class DepartmentMenu {
      * Displays the department menu
      */
     public void show() {
-        String code = input.readLine("Department code: ");
+        int ID = input.readInt("Department ID: ",1000,9999);
         Department d;
         try {
-            d = service.getDepartment(code);
+            d = service.getDepartment(ID);
         }
         catch (IllegalArgumentException e) {
             System.out.println("Error: " + e.getMessage());

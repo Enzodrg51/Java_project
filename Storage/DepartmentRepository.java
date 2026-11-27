@@ -44,7 +44,7 @@ public class DepartmentRepository extends CsvRepository<Department>{
      */
     @Override
     protected String header() {
-        return "code,name";
+        return "id,code,name";
     }
 
     /**
@@ -55,9 +55,10 @@ public class DepartmentRepository extends CsvRepository<Department>{
      */
     @Override
     protected Department parse(String[] fields) {
-        String code = fields[0].trim();
-        String name = fields[1].trim();
-        return new Department(code, name);
+        int ID = Integer.parseInt(fields[0].trim());
+        String code = fields[1].trim();
+        String name = fields[2].trim();
+        return new Department(ID,code, name);
     }
 
     /**
@@ -67,6 +68,20 @@ public class DepartmentRepository extends CsvRepository<Department>{
      */
     @Override
     protected String format(Department d) {
-        return d.getCode() + "," + d.getName();
+        return d.getID() + d.getCode() + "," + d.getName();
+    }
+
+    /**
+     * Finds a department by their code
+     * @param code the code of the department
+     * @return the department with this code or null
+     */
+    public Department findByID(int ID) {
+        for (Department d : findAll()) {
+            if (d.getID()==ID) {
+                return d;
+            }
+        }
+        return null;
     }
 }

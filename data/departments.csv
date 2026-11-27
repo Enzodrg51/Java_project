@@ -1,4 +1,4 @@
-code,name
-CS,Computer Science & Information Systems
-MS,Mathematics & Statistics
-FI,Accounting & Finance
+id,code,name
+1001,CS,Computer Science & Information Systems
+1002,MS,Mathematics & Statistics
+1003,FI,Accounting & Finance
