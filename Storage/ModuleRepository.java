@@ -1,8 +1,3 @@
-/**
- * Access to modules.csv: code,name,credits,semester,facultyIds
- * @author Enzo DORIGO/Antoine DOUINE
- */
-
 package Storage;
 
 import Academic.Module;
@@ -11,6 +6,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Access to modules.csv: code,name,credits,semester,facultyIds
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
 public class ModuleRepository extends CsvRepository<Module>{
 
     /**
