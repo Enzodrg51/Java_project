@@ -15,6 +15,7 @@ public class Department {
 
     /**
      * Creates a department
+     * @param ID the department's ID
      * @param code the code of the department
      * @param name the name of the department
      */
