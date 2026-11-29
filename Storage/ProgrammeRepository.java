@@ -86,7 +86,7 @@ public class ProgrammeRepository extends CsvRepository<Programme> {
 
     /**
      * Converts a Programme into one CSV line.
-     * @param p 
+     * @param p a programme
      * @return the Programme built from the fields
      */
     @Override
@@ -98,7 +98,7 @@ public class ProgrammeRepository extends CsvRepository<Programme> {
     /**
      * Converts one CSV line into a Programme.
      * @param fields the line split on ',' ; fields[5] (moduleCodes) may be empty or missing
-     * @return programme
+     * @return programme 
      * @throws NumberFormatException if durationYears is not an integer
      */
     @Override

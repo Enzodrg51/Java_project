@@ -29,40 +29,35 @@ public class Result {
     }
     
     /**
-    * Returns the student ID.
-    * @return ID 
+    * @return ID the student ID.
     */
     public int getStudentId(){
         return ID;
     }
 
     /**
-    * Returns the module code.
-    * @return moduleCode 
+    * @return moduleCode the module code
     */
     public String getModulecode(){
         return moduleCode;
     }
 
     /**
-    * Returns the academic year.
-    * @return academicYear 
+    * @return academicYear the academic year
     */
     public String getAcademicYear(){
         return academicYear;
     }
 
     /**
-    * Returns the grade.
-    * @return grade 
+    * @return grade the grade
     */
     public Grade getGrade(){
         return grade;
     }
 
     /**
-    * Returns the semester in wich the student is.
-    * @return semester 
+    * @return semester the semester in wich the student is
     */
     public int getSemester(){
         return semester;
@@ -77,8 +72,7 @@ public class Result {
     }
 
     /**
-    * Returns boolean depending on whether the student passes or not
-    * @return true or false 
+    * @return true or false depending on wheter the student passes or not
     */  
     public boolean isPass(){
         return grade.isPass();

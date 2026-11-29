@@ -36,7 +36,7 @@ public class InputMenu{
      * @param text
      * @param min
      * @param max
-     * @return value
+     * @return value the value of the integer input
      */
     public int readInt(String text , int min , int max){
         while (true){

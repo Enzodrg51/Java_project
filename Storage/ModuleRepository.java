@@ -31,7 +31,7 @@ public class ModuleRepository extends CsvRepository<Module>{
 
     /**
      * Converts a Module into one CSV line.
-     * @param m
+     * @param m a module
      * @return the Module built from the fields
      */
     @Override
@@ -43,7 +43,7 @@ public class ModuleRepository extends CsvRepository<Module>{
     /**
      * Converts one CSV line into a Module.
      * @param fields the line split on ',' 
-     * @return programme
+     * @return A new module
      */
     @Override
     protected Module parse(String[] fields) {
@@ -57,8 +57,8 @@ public class ModuleRepository extends CsvRepository<Module>{
 
     /**
      * Looks up a module by code.
-     * @param code
-     * @return p
+     * @param code the module code
+     * @return m the module find by the code
      */
     public Module findByCode(String code) {
         for (Module m : findAll()) {
@@ -79,8 +79,8 @@ public class ModuleRepository extends CsvRepository<Module>{
 
     /**
      * Looks up a module by teacher's ID.
-     * @param teacherId 
-     * @return found
+     * @param teacherId the teacher' ID
+     * @return found the list of module where the teacher is.
      */
     public List<Module> findByTeacherId(int teacherId) {
         List<Module> found = new ArrayList<>();
@@ -95,7 +95,7 @@ public class ModuleRepository extends CsvRepository<Module>{
     /**
      * Builds a map of all modules, indexed by module code.
      * Used by the QCA calculations to find the credits of a module from its code.
-     * @return map
+     * @return map an dictionary for different module
      */
     public Map<String, Module> asMap() {
         Map<String, Module> map = new HashMap<>();

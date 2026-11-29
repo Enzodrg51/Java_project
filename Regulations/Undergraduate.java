@@ -23,8 +23,7 @@ public class Undergraduate implements ProgressionRule{
     }
 
     /**
-     * Returns the code of this rule
-     * @return "UG"
+     * @return "UG" the code of this rule
      */
     @Override
     public String getLevelCode(){

@@ -21,8 +21,7 @@ public enum ProgressionStatus {
     }
 
     /**
-     * Returns the text displayed to the user for this status
-     * @return the label
+     * @return the label the text displayed to the user for this status
      */
     public String getLabel() {
         return label;

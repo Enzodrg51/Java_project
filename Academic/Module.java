@@ -29,7 +29,6 @@ public class Module {
     }
 
     /**
-     * Returns the module code.
      * @return code
      */
     public String getCode(){
@@ -37,16 +36,14 @@ public class Module {
     }
 
     /**
-    * Returns the module name.
-    * @return name 
+    * @return name the module name
     */
     public String getName(){
         return name;
     }
 
     /**
-     * Returns the teacher's ID
-     * @return teacherId
+     * @return teacherId the teacher's ID
      */
 
     public int getTeacherId(){
@@ -54,16 +51,14 @@ public class Module {
     }
 
     /**
-     * Returns the number of credits ETCS.
-     * @return credits
+     * @return credits the number of credits ETCS
      */
     public int getCredits(){
         return credits;
     }
 
     /**
-     * Returns the semester in which the module is studied.
-     * @return semester
+     * @return semester the semester in which the module is studied.
      */
     public int getSemester(){
         return semester;

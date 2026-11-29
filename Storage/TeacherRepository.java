@@ -31,7 +31,7 @@ public class TeacherRepository extends CsvRepository<Teacher> {
     /**
      * Converts a Teacher into one CSV line. Called by add() and saveAll().
      * The column order must match header() and parse().
-     * @param teacher
+     * @param teacher a teacher
      * @return the CSV line, e.g. "12,Dr Murphy,CS"
      */
     @Override

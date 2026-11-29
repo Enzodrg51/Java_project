@@ -17,7 +17,7 @@ public class QcaCalculator {
      * Weighted average of the grade points of the given results.
      * @param results
      * @param modules
-     * @return qca
+     * @return qca the average of the grade points
      */
     private double compute(List<Result> results, Map<String, Module> modules){
         double totPoints = 0;
@@ -40,12 +40,11 @@ public class QcaCalculator {
     }
     
     /**
-     * Qca of one semester of one academic year.
      * @param results
      * @param modules
      * @param year
      * @param semester
-     * @return compute(selected,modules)
+     * @return compute(selected,modules) the Qca of one semester of one academic year.
      */
     public double semesterQca(List<Result> results, Map<String, Module> modules, String year, int semester){
         List<Result> selected = new ArrayList<>();
@@ -59,11 +58,10 @@ public class QcaCalculator {
     }
 
     /**
-     * Qca of one full academic year.
      * @param results
      * @param modules
      * @param year
-     * @return compute(selected,modules)
+     * @return compute(selected,modules) the Qca over the whole programme
      */
     public double yearQca(List<Result> results,Map<String, Module> modules,String year) {
         List<Result> selected = new ArrayList<>();
@@ -77,10 +75,9 @@ public class QcaCalculator {
 
     
     /**
-     * Qca over the whole programme
      * @param results
      * @param modules
-     * @return compute(results,modules)
+     * @return compute(results,modules) the Qca over the whole programme
      */
     public double programmeQca(List<Result> results, Map<String , Module> modules){
         return compute(results,modules);

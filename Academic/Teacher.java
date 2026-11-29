@@ -12,6 +12,9 @@ public class Teacher extends User {
         this.departmentCode = departmentCode;
     }
 
+    /**
+     * @return departmentCode the department code where the teacher teaches
+     */
     public String getDepartmentCode(){
         return departmentCode;
     }

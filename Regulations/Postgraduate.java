@@ -23,8 +23,7 @@ public class Postgraduate implements ProgressionRule{
     }
 
     /**
-     * Returns the code of this rule
-     * @return "PG"
+     * @return "PG" the code of this rule
      */
     @Override 
     public String getLevelCode(){
