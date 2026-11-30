@@ -68,7 +68,7 @@ public class DepartmentRepository extends CsvRepository<Department>{
      */
     @Override
     protected String format(Department d) {
-        return d.getID() + d.getCode() + "," + d.getName();
+        return d.getID() + "," + d.getCode() + "," + d.getName();
     }
 
     /**
