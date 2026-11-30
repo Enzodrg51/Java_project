@@ -1,0 +1,32 @@
+package Regulations;
+
+/**
+ * Postgraduate class evaluates if a postgraduate student progress or not.
+ * @author Enzo DORIGO/Antoine DOUINE
+ */
+public class Postgraduate implements ProgressionRule{
+    /** Minimum cumulative QCA required to progress */
+    private static final double MIN_QCA = 2.00;
+
+    /**
+     * Decides if a postgraduate student progresses
+     * @param qca the cumulative QCA of the student
+     * @param failedModules the number of failed modules
+     * @return PROGRESS if all conditions ar met, DOES_NOT_PROGRESS otherwise
+     */
+    @Override
+    public ProgressionStatus evaluate(double qca, int failedModules){
+        if (qca >= MIN_QCA && failedModules == 0){
+            return ProgressionStatus.PROGRESS;
+        }
+        return ProgressionStatus.DOES_NOT_PROGRESS;
+    }
+
+    /**
+     * @return "PG" the code of this rule
+     */
+    @Override 
+    public String getLevelCode(){
+        return "PG";
+    }
+}

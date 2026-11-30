@@ -1,0 +1,21 @@
+code,name,credits,semester,teacherId
+CS4141,Introduction to Programming,6,1,10000001
+CS4221,Foundations of Computer Science 1,6,1,10000002
+CS4013,Object Oriented Development,6,1,10000001
+CS4004,Software Testing and Inspection,6,1,10000002
+CS4023,Operating Systems,6,1,10000002
+CS4084,Mobile Application Development,6,1,10000003
+CS4416,Database Systems,6,1,10000003
+CS4106,Machine Learning: Methods and Applications,6,1,10000003
+MS4111,Discrete Mathematics 1,6,1,10000004
+MS4021,Calculus 1,6,1,10000004
+AC4001,Principles of Accounting,6,1,10000005
+FI4003,Finance,6,1,10000005
+AC4213,Financial Accounting,6,1,10000005
+CS4082,Introduction to Web Development,6,2,10000001
+CS4115,Data Structures and Algorithms,6,2,10000002
+CS4826,Human-Computer Interaction,6,2,10000003
+CS4168,Data Mining,6,2,10000003
+MS4022,Calculus 2,6,2,10000004
+MS4122,Further Linear Algebra,6,2,10000004
+AC4002,Managerial Accounting,6,2,10000005

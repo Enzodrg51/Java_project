@@ -1,0 +1,194 @@
+UL Student Records System - Assumptions and Implementation Rules:
+CS4013 Project, University of Limerick
+Students:   Enzo DORIGO     -  26283395
+            Antoine DOUINE  -  26243121
+ 
+_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_
+ 
+This document lists the parts of the handbook of academic
+regulations and procedures 2026/27 that the system implements,
+the rules that are not implemented, and the assumptions made
+during the design. As allowed by the project brief,
+the system implements a representative subset of the regulations.
+ 
+ 
+I. Implemented rules:
+ 
+    1. Grades:
+ 
+        Grade | QPV  | Credits awarded
+          A1  | 4.00 |       Yes
+          A2  | 3.60 |       Yes
+          B1  | 3.20 |       Yes
+          B2  | 2.80 |       Yes
+          B3  | 2.60 |       Yes
+          C1  | 2.40 |       Yes
+          C2  | 2.00 |       Yes
+          D1  | 1.60 |       Yes
+          F   | 0.00 |       No
+          NG  | 0.00 |       No
+ 
+        F and NG are deficient grades: the credits of the module
+        are not awarded. D1 is a compasating fail: the credits are
+        awarded, so D1 is not counted as a failed module.
+ 
+    2. QCA calculation:
+ 
+        QCA = sum(QPV x module credits) / sum(module credits)
+ 
+        The system calculation:
+ 
+            -> the semester QCA: result of one semester of one
+            academic year.
+ 
+            -> the year QCA: results of one academic year.
+ 
+            -> the cumulative QCA: all the results of the student's
+            programme.
+        A student with no results has a QCA of 0.
+    3. Progression:
+ 
+        A student meets the minimum academic stadard and progresses
+        only if both conditions are met:
+ 
+            -> a cumulative QCA of at least 2.00.
+ 
+            -> credits awarded in every module taken to date
+            (no for F or NG).
+        Otherwise, the student does not progress. Progression is
+        evaluated on all the results obtained in the programme up
+        to the semester review.
+    4. Roles:
+ 
+        -> Students can view their own transcript.
+ 
+        -> Teachers can submit results for the modules they are
+        responsible for, and look up the transcript of any student.
+ 
+        -> Departments can add students, programmes and modules,
+        register students on programmes, and hold exam boards for
+        their own programmes.
+ 
+ 
+II. Design assumptions:
+    1. Programmes and progression rules:
+ 
+        -> The same minimum standard applies to UG and PG programmes,
+        The rule is still modelled with one class per level, so that
+        level-specific rules can be added later without changing the
+        rest of the system.
+ 
+        -> The level of a programme is stored as UG or PG in 
+        programmes.csv
+ 
+    2. Modules and results:
+ 
+        -> A module is taught in one semester only (1: autumn,
+        2: spring).
+ 
+        -> A module can belong to several programmes.
+ 
+        -> Each module has exactly one responsible teacher.
+ 
+        -> A student has at most one result per module and per
+        academic year.
+ 
+        -> A result obtained in another academic year is stored
+        as a new result.
+ 
+        -> Results can only be recorded for a module that
+        belongs to the student's programme.
+ 
+    3. Students:
+ 
+        -> A student is registered on at most one programme.
+ 
+        -> A student registered on a programme but with no
+        results has a QCA of 0 and does not progress.
+ 
+        -> The current year of a student is not updated
+        automatically after an exam board.
+    4. Exam boards:
+ 
+        -> An exam board is held by a department for an academic
+        year and a semester. It reviews every student registered
+        on the department's programmes and flags the students 
+        who do not progress.
+ 
+        -> The exam board produces a report only: it does not 
+        change any stored data.
+ 
+        -> All the registered students are reviewed.
+    5. Users and input:
+ 
+        -> Students, teachers and departments log in with their
+        ID only.
+ 
+        -> Student and teacher ID have 8 digits. Department ID
+        have 4 digits.
+ 
+        -> Academic year use the format 2026/27.
+ 
+        -> Departments and teachers can only be added by editing
+        the CSV files.
+ 
+    6. Data storage:
+ 
+        -> All the data is stored in six CSV files in the data
+        folder.
+ 
+        -> The first line of each file is a header line.
+ 
+        -> Values must not contain "," or ";".
+ 
+        -> If a CSV file is missing, it is created empty with
+        only its header line
+ 
+ 
+III. Test data:
+ 
+    Student case:
+ 
+            ID    |                 Case
+ 
+         24100001 | All modules passed, progresses
+ 
+         24100002 | Several D1 grades, cumulative QCA below 2.00
+ 
+         24100003 | Progresses in 2025/26, then F in 2026/27 S1
+ 
+         24100004 | D1 grade (QCA 1.60), still progress
+ 
+         24100005 | Registered on a programme but no results yet
+ 
+         24100006 | Taught postgraduate student who progresses
+ 
+         24100007 | Taught postgraduate student with an NG grade
+ 
+         24100008 | Student of Accounting & Finances department
+ 
+         24100009 | Student not registered on any programme
+    Teacher case:
+ 
+            ID    |                 Case
+         10000001 | Teacher responsible for CS4141 and CS4013
+         10000006 | Teacher responsible for no module
+ 
+    Department case:
+ 
+            ID    |                     Case
+           1001   | Computer Science & Information Systems (CS)
+           1003   | Accounting & Finance (FI)
+
+ 
+    Suggested demonstration: 
+    -> log in as department 1001, choose option 5, (Hold an exam board),
+    academic year 2026/27, semester 1.
+ 
+    -> log in as teacher 10000001, choose option 2,
+    then write the ID 24100001.
+ 
+    -> log in as teacher 10000001, choose option 1,
+    then option 2, enter the grades for all student,
+    choose option 2, student ID: 24100001, see the
+    information for academic year 2026/27; semester 1; module CS4013
